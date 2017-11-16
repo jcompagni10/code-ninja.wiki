@@ -1,4 +1,6 @@
 # Component Hierarchy
 
-* Header
-** NavDropdown
+## Header
+* NavDropdown
+* User Notifications Dropdown
+* User Settings Dropdown
