@@ -17,6 +17,7 @@
 ### `tasks`
 + `GET /api/tasks/` - returns index of all tasks (not sure if actually necessary) 
 + `GET /api/tasks/:id` - returns task joined with tests
++ `POST /api/tasks/:id/check` - checks correctness of task, returns test results
 
 ### `level sets`
 + `GET /api/task_sets` - returns index of all tasks sets joined with title and order of tasks and user task completion
