@@ -37,7 +37,7 @@
   + Components:
     +`SessionForm`
   + Route: `/#/login` and `/#/signup`
-  + State: `errors.login`
+  + State: `errors.login`, `errors.signup`
 
 ## NavContainer
 + `NavContainer`
@@ -58,7 +58,7 @@
       + `LevelSetIndex`
         +`LevelSetIndexItem`
   + Route: `/#/arcade`
-  + State: `entities.level_sets`, `current_user`
+  + State: `entities.level_sets`, `session.current_user`
 + `BotSubNavContainer`
   + Components:
     + `BotSubNav`
@@ -79,4 +79,4 @@
       + `TestsIndex`
         + `TestsIndexItem`
   + Route: `/#/:mode/repl/:taskId/:language`
-  + State: `current_task.tests`, `current_task.info`
+  + State: `current_tests`, `current_task`
