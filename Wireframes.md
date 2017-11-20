@@ -3,16 +3,16 @@
 ## Landing Page
 ![](https://raw.githubusercontent.com/jcompagni10/code-ninja/master/Design%20Docs/wireframe%20images/Landing%20Page.png)
 
-## Home Page
+## Dashboard
 ![](https://raw.githubusercontent.com/jcompagni10/code-ninja/master/Design%20Docs/wireframe%20images/Home%20Page.png)
 
-## Home Page (Nav Dropdown)
+## Dashboard (Nav Dropdown)
 ![](https://raw.githubusercontent.com/jcompagni10/code-ninja/master/Design%20Docs/wireframe%20images/Home%20Page2.png)
 
-## Home Page (Notifications Dropdown)
+## Dashboard (Notifications Dropdown)
 ![](https://raw.githubusercontent.com/jcompagni10/code-ninja/master/Design%20Docs/wireframe%20images/Home%20Page3.png)
 
-## Home Page (User Dropdown)
+## Dashboard (User Dropdown)
 ![](https://raw.githubusercontent.com/jcompagni10/code-ninja/master/Design%20Docs/wireframe%20images/Home%20Page4.png)
 
 ## Bot Sub-nav
