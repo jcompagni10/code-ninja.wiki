@@ -73,6 +73,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
 | `order`              | integer   | not null                       |
+| `image_url`          | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -100,6 +101,7 @@
 | `wins`               | integer   | not null, default: 0           |
 | `losses`             | integer   | not null, default: 0           |
 | `ties`               | integer   | not null, default: 0           |
+| `image_url`          | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `task_id` references `tasks`  
