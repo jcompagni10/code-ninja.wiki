@@ -78,5 +78,5 @@
       + `CodeArea`
       + `TestsIndex`
         + `TestsIndexItem`
-  + Route: `/#/bots/repl/:taskId/:language`, `/#/arcade/repl/:taskId/:language`
+  + Route: `/#/:mode/repl/:taskId/:language`
   + State: `current_task.tests`, `current_task.info`
