@@ -36,4 +36,4 @@
 + `/dashboard` - navigate to mode of play
 + `/arcade` - select arcade level
 + `/bots` - select bot
-+ `/:mode/repl/:taskId/:language - complete a task in repl
++ `/:mode/repl/:taskId/:language` - complete a task in repl
