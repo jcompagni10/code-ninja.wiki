@@ -20,14 +20,14 @@
     + `UserScore`
       + `UserScore`
       + State: `session.current_user[score]`
-    + `NotificationsDropDown`
+    + `NotificationsDropDown` //extra mvp
       + `NotificationsIndex`
       + `NotificationItem`
       + State: `session.current_user[notifications]`
     + `UserMenu`
       + `UserProfileInfo`
       + `UserScore`
-      + State: `session.current_user[score]`, `session.current_user[profile_pic]`, `session`, `session.current_user[username]`
+      + State: `session.current_user[score]`, `session.current_user[profile_pic]`, `session.current_user[username]`
 
 
 **Note:** All other components are rendered inside of `MainPage`
