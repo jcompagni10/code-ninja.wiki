@@ -28,8 +28,8 @@ Code Ninja, a Code Fights clone, is a website that allow a user to practice codi
   + Track bot and user record
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
-
 ## Bonus MVPS
+
 ### 8. Head to Head
   + Track user time to completion
   + Determine Winner
