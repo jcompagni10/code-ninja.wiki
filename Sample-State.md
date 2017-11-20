@@ -91,7 +91,7 @@
     ],
     current_task: {
       title: "add",
-      fxn_name: "add (input1, input2",
+      fxn_name: "add (input1, input2)",
       description: "Write a function that returns the sum of two numbers.",
       example: "For param1 = 1 and param2 = 2, the output should be add(param1, param2) = 3.",
       time_limit: "2000", //in ms
