@@ -89,39 +89,40 @@
          ]
       },
     ],
-  current_task: {
-    title: "add",
-    fxn_name: "add (input1, input2",
-    description: "Write a function that returns the sum of two numbers.",
-    example: "For param1 = 1 and param2 = 2, the output should be add(param1, param2) = 3.",
-    time_limit: "2000", //in ms
-    output_type: "integer",
-    output_description: "The sum of the two inputs.",
-    num_tests: 4
-  }
-  current_tests: {
-    passed: false,
-    tests: [
-      {
-        inputs: [1,2],
-        expected: 3,
-        got: 3,
-        passed: true,
-      },
-      {
-        inputs: [5,2],
-        expected: 7,
-        got: 7,
-        passed: true,
-      },
-      {
-        inputs: [-5,2],
-        expected: -3,
-        got: 3,
-        passed: false,
-      }
-    ]
-  }, 
+    current_task: {
+      title: "add",
+      fxn_name: "add (input1, input2",
+      description: "Write a function that returns the sum of two numbers.",
+      example: "For param1 = 1 and param2 = 2, the output should be add(param1, param2) = 3.",
+      time_limit: "2000", //in ms
+      output_type: "integer",
+      output_description: "The sum of the two inputs.",
+      num_tests: 4
+    }
+    current_tests: {
+      passed: false,
+      tests: [
+        {
+          inputs: [1,2],
+          expected: 3,
+          got: 3,
+          passed: true,
+        },
+        {
+          inputs: [5,2],
+          expected: 7,
+          got: 7,
+          passed: true,
+        },
+        {
+          inputs: [-5,2],
+          expected: -3,
+          got: 3,
+          passed: false,
+        }
+      ]
+    },
+  } 
   ui: {
     loading: true/false,
     mode: arcade
