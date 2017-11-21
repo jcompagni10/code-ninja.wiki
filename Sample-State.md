@@ -3,92 +3,96 @@
 ```js
 {
   entities: {
-    bots: [
-      //Bots are stored in array ordered by bot.order
-      1: {
-        id: 1,
-        name: "Ada Lovelace",
-        description: "Everybody's gotta start somewhere"
-        task_id: 11,
-        time: 50000,
-        wins: 4,
-        losses: 12,
-        ties: 2,
-        current_user_beaten: true
-      },
-      2: {
-        id: 2,
-        name: "Yukihiro Matsumoto",
-        description: "A real gem of a programmer"
-        task_id: 22,
-        time: 100000,
-        wins: 8,
-        losses: 3,
-        ties: 1,
-        current_user_beaten: false
-      },
-      3: {
-        id: 2,
-        name: "Brendan Eich",
-        description: "This ones a real (fire)fox"
-        task_id: 22,
-        time: 150000,
-        wins: 5,
-        losses: 1,
-        ties: 0,
-        current_user_beaten: false
-      },
-    ],
-    level sets: [
-      //levels sets are stored in array ordered by level_set.order
-      1: {
-        id: 1,
-        name: "Easy As Pi",
-        image_url: http://imagehost.com/imgname,
-        completed_by_user: true
-      //tasks are stored in array ordered by task.order
-        tasks: [
-          1: {
-            id: 1,
-            name: "add",
-            current_user_completed: true
-           },
-          2: {
-            id: 5,
-            name: "subtract",
-            current_user_completed: true
-           },
-          3: {
-            id: 6,
-            name: "Year from Century",
-            current_user_completed: true
-           },
-         ]
-      },
-      2: {
-        id: 1,
-        name: "Getting Tricky",
-        image_url: http://imagehost.com/imgname2,
-        completed_by_user: false
-        tasks: [
-          {
-            id: 8,
-            name: "base10toBinary",
-            current_user_completed: true
-           },
-          {
-            id: 10,
-            name: "substrings",
-            current_user_completed: true
-           },
-          {
-            id: 12,
-            name: "sortByDigitalRoot",
-            current_user_completed: false
-          },
-         ]
-      },
-    ],
+    bots: {
+      by_id: {
+        1: {
+          id: 1,
+          name: "Ada Lovelace",
+          description: "Everybody's gotta start somewhere"
+          task_id: 11,
+          time: 50000,
+          wins: 4,
+          losses: 12,
+          ties: 2,
+          current_user_beaten: true
+        },
+        2: {
+          id: 2,
+          name: "Yukihiro Matsumoto",
+          description: "A real gem of a programmer"
+          task_id: 22,
+          time: 100000,
+          wins: 8,
+          losses: 3,
+          ties: 1,
+          current_user_beaten: false
+        },
+        3: {
+          id: 2,
+          name: "Brendan Eich",
+          description: "This ones a real (fire)fox"
+          task_id: 22,
+          time: 150000,
+          wins: 5,
+          losses: 1,
+          ties: 0,
+          current_user_beaten: false
+        },
+      }
+      ids: [1,2,3]
+    },
+    level sets: {
+      by_id:{
+        1: {
+          id: 1,
+          name: "Easy As Pi",
+          image_url: http://imagehost.com/imgname,
+          completed_by_user: true
+        //tasks are stored in array ordered by task.order
+          tasks: [
+            1: {
+              id: 1,
+              name: "add",
+              current_user_completed: true
+            },
+            2: {
+              id: 5,
+              name: "subtract",
+              current_user_completed: true
+            },
+            3: {
+              id: 6,
+              name: "Year from Century",
+              current_user_completed: true
+            },
+          ]
+        }
+        2: {
+          id: 1,
+          name: "Getting Tricky",
+          image_url: http://imagehost.com/imgname2,
+          completed_by_user: false
+          tasks: [
+            {
+              id: 8,
+              name: "base10toBinary",
+              current_user_completed: true
+             },
+            {
+              id: 10,
+              name: "substrings",
+              current_user_completed: true
+             },
+            {
+              id: 12,
+              name: "sortByDigitalRoot",
+              current_user_completed: false
+            },
+           ]
+        },
+      }
+      ids: [1,2]
+    },
     current_task: {
       title: "add",
       fxn_name: "add (input1, input2)",
@@ -122,7 +126,7 @@
         }
       ]
     },
-  } 
+  }
   ui: {
     loading: true/false,
     mode: arcade
