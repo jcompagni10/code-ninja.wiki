@@ -20,7 +20,7 @@
 + `POST /api/tasks/:id/check` - checks correctness of task, returns test results
 
 ### `level sets`
-+ `GET /api/task_sets` - returns index of all tasks sets joined with title and order of tasks and user task completion
++ `GET /api/level_sets` - returns index of all tasks sets joined with title and order of tasks and user task completion
 
 ### `bots`
 + `GET /api/bots` - returns index of all bots joined with user bot_completion
