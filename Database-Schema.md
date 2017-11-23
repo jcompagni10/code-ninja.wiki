@@ -83,6 +83,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `task_id`            | integer   | not null, indexed, foreign key |
 | `user_id`            | integer   | not null, indexed, foreign key |
+| `mode`               | string    | not null                        |
 | `chars`              | integer   |                                |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
