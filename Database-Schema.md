@@ -114,6 +114,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `bot_id`             | integer   | not null, indexed, foreign key |
 | `user_id`            | integer   | not null, indexed, foreign key |
+| `time`               | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `bot_id` references `bots`  
