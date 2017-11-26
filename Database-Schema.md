@@ -31,6 +31,21 @@
 | `updated_at`         | datetime  | not null                       |
 + `level_set_id` references `level_sets`  
 
+## `tasks`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `user_id`            | integer   | not null, foreign key          |
+| `task_id`            | integer   | not null, foreign key          |
+| `mode`               | string    | not null                       |
+| `user_input`         | text      | not null                       |
+| `completed`          | boolean   | not null                       |
+| `score`              | integer   | not null, default: 0           |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
++ `user_id` references `users`  
++ `task_id` references `tasks`  
+
 ## `inputs`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -56,7 +71,7 @@
 | `updated_at`      | datetime  | not null                       |
 + `task_id` references `tasks`  
 
-## `tests_inputs`
+## `test_inputs`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
