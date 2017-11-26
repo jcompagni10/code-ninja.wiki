@@ -31,7 +31,7 @@
 | `updated_at`         | datetime  | not null                       |
 + `level_set_id` references `level_sets`  
 
-## `tasks`
+## `user_solutions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
